@@ -1,6 +1,6 @@
 cask "cliphoard" do
-  version "0.1"
-  sha256 "88848f8683ce277b154f79a0eb10f7c5046af4d307b0f87dc9c0fb0f901ab62d"
+  version "0.2"
+  sha256 "4fb8f537632b383417e673e1a449bd823fa115d10b55b4d816e9bb4b07ceea08"
 
   url "https://github.com/jonasheinrich/Cliphoard/releases/download/v#{version}/Cliphoard-#{version}.dmg"
   name "Cliphoard"
